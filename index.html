@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>筋トレの魅力 | 人生を変える最強の習慣</title>
+    <meta name="description" content="筋トレをやったことがないあなたへ。身体も心も劇的に変える、筋トレの本当の魅力を伝えます。">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content animate-fade-in">
+            <h1>身体を変え、<br>心を変える。</h1>
+            <p>筋トレは、未来の自分への最高の投資です。<br>今、新しい自分を始めませんか？</p>
+            <a href="#benefits" class="btn-primary">魅力を知る</a>
+        </div>
+    </header>
+
+    <!-- Benefits Section -->
+    <section id="benefits">
+        <h2 class="section-title">筋トレの驚くべきメリット</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="assets/health.png" alt="健康と活力">
+                <h3>健康と活力の向上</h3>
+                <p>代謝が上がり、疲れにくい身体へ。日々の生活に溢れるようなエネルギーをもたらします。</p>
+            </div>
+            <div class="card">
+                <img src="assets/confidence.png" alt="自信の向上">
+                <h3>圧倒的な自己肯定感</h3>
+                <p>「自分にもできる」という成功体験の積み重ねが、揺るぎない自信を育みます。見た目の変化は心に直結します。</p>
+            </div>
+            <div class="card">
+                <img src="assets/hero.png" alt="習慣化">
+                <h3>規律のあるライフスタイル</h3>
+                <p>トレーニングを通じて、自己管理能力や目標達成力が自然と身につき、人生のあらゆる面でポジティブな影響を与えます。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Myths Section -->
+    <section class="myths" id="myths">
+        <h2 class="section-title">よくある誤解を解く</h2>
+        <div class="grid">
+            <div class="card">
+                <div class="myth-item">
+                    <div class="myth-q">ムキムキになりすぎてしまうのでは？</div>
+                    <div class="myth-a">安心してください。意図的に過酷なトレーニングと食事制限をしない限り、モデルのような引き締まった身体を目指すのが一般的です。</div>
+                </div>
+                <div class="myth-item">
+                    <div class="myth-q">時間がなくて続けられない</div>
+                    <div class="myth-a">週に2回、30分程度からでも十分な効果があります。自宅での自重トレーニングから気軽に始められます。</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="myth-item">
+                    <div class="myth-q">何から始めていいかわからない</div>
+                    <div class="myth-a">まずはスクワット10回から。完璧を求めず、昨日よりもほんの少しだけ動くことからスタートしましょう。</div>
+                </div>
+                <div class="myth-item">
+                    <div class="myth-q">ジムに通うのはハードルが高い</div>
+                    <div class="myth-a">最初は自宅で十分です。着慣れたTシャツで、好きな音楽をかけながら自分のペースで始められます。</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Starter Guide Section -->
+    <section id="start">
+        <h2 class="section-title">さあ、一歩を踏み出そう</h2>
+        <div class="grid">
+            <div class="card" style="grid-column: 1 / -1; display: flex; align-items: center; gap: 40px; flex-wrap: wrap;">
+                <img src="assets/beginner.png" alt="初心者向けガイド" style="max-width: 400px; margin-bottom: 0;">
+                <div style="flex: 1; min-width: 300px;">
+                    <h3>準備はいりません。今、この瞬間から。</h3>
+                    <p style="margin-bottom: 20px;">必要なのは、ほんの少しの勇気だけ。<br>スマホを置いて、深く呼吸をして、その場でスクワットを一度やってみてください。それが、あなたの人生を変える第一歩です。</p>
+                    <a href="#" class="btn-primary">今日から始める</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Strength Culture Japan. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        // Smooth Scroll Trigger Animation Observer
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fade-in');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.card, .section-title').forEach(el => {
+            el.style.opacity = '0';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
